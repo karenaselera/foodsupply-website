@@ -1,0 +1,329 @@
+
+
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>KARENA SELERA | Food Supply Partner</title>
+
+<meta name="description" content="Supplier bahan makanan untuk restoran, hotel, cafe dan catering. Katalog harga HOREKA.">
+
+<style>
+
+:root{--navy:#102638;--navy2:#19384c;--gold:#c9a66b;--cream:#f7f5ef;--ink:#243441}
+
+*{box-sizing:border-box}
+
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:var(--cream)}
+
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+
+.logo{font-size:20px;font-weight:800;letter-spacing:2px}
+
+.logo small{display:block;font-size:10px;color:var(--gold);letter-spacing:3px;margin-top:5px}
+
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
+
+.hero{background:linear-gradient(120deg,#102638,#24485c);color:white;padding:65px 7% 75px}
+
+.hero small{color:var(--gold);letter-spacing:3px;font-weight:bold}
+
+.hero h1{font-size:clamp(34px,7vw,58px);max-width:650px;line-height:1.08;margin:18px 0}
+
+.hero p{color:#d7e0e5;max-width:530px;line-height:1.7}
+
+.btn{display:inline-block;background:var(--gold);color:#152b39;padding:14px 20px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:15px}
+
+section{padding:42px 6%}
+
+.section-title{font-size:28px;color:var(--navy);margin:0 0 8px}
+
+.sub{color:#687782;line-height:1.6;margin:0 0 24px}
+
+.categories{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+
+.cat{border:1px solid #d6d1c6;background:white;color:var(--navy);padding:10px 14px;border-radius:22px;cursor:pointer}
+
+.cat.active{background:var(--navy);color:white}
+
+.search{width:100%;padding:14px;border:1px solid #d8d5cd;border-radius:7px;font-size:15px;background:white}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:20px}
+
+.card{background:white;border:1px solid #e7e2d8;border-radius:9px;padding:18px;display:flex;flex-direction:column;min-height:165px}
+
+.card .tag{font-size:11px;color:#92713e;text-transform:uppercase;letter-spacing:1px}
+
+.card h3{margin:12px 0 7px;color:var(--navy);font-size:17px}
+
+.card p{margin:0;color:#71808a;font-size:13px}
+
+.price{font-size:19px;font-weight:bold;color:var(--navy);margin-top:auto;padding-top:18px}
+
+.price small{font-size:12px;font-weight:normal;color:#7a858b}
+
+.note{background:#eee9dc;border-left:4px solid var(--gold);padding:17px;margin-top:25px;line-height:1.7;font-size:13px}
+
+.about{background:white}
+
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+
+.about-item{padding:20px;border:1px solid #e8e3d9;border-radius:8px}
+
+.about-item strong{color:var(--navy);display:block;margin-bottom:8px}
+
+.contact{background:var(--navy);color:white;text-align:center}
+
+.contact h2{font-size:30px}
+
+.contact p{color:#d4dfe5;line-height:1.7}
+
+footer{padding:22px;text-align:center;background:#0b1c29;color:#b8c5cc;font-size:12px}
+
+@media(max-width:600px){nav{display:none}.hero{padding-top:48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:13px;min-height:175px}.card h3{font-size:15px}.price{font-size:16px}section{padding:34px 5%}}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">KARENA SELERA<small>FOOD SUPPLY PARTNER</small></div>
+
+  <nav><a href="#home">Beranda</a><a href="#katalog">Katalog</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav>
+
+</header>
+
+<div class="hero" id="home">
+
+  <small>YOUR B2B FOOD SUPPLY PARTNER</small>
+
+  <h1>Quality Ingredients. Reliable Supply.</h1>
+
+  <p>Mendukung kebutuhan bahan baku restoran, hotel, cafe, catering dan bisnis kuliner dengan pilihan produk yang beragam.</p>
+
+  <a class="btn" href="#katalog">JELAJAHI KATALOG</a>
+
+</div>
+
+<section id="katalog">
+
+  <h2 class="section-title">Katalog Produk</h2>
+
+  <p class="sub">Pilihan bahan makanan untuk kebutuhan profesional. Harga yang ditampilkan adalah harga HOREKA berdasarkan daftar supplier yang diterima.</p>
+
+  <input class="search" id="search" placeholder="Cari produk, misalnya salmon atau udang..." oninput="render()">
+
+  <div class="categories" id="categories"></div>
+
+  <div class="grid" id="products"></div>
+
+  <div class="note"><strong>Ketentuan HOREKA</strong><br>
+
+  Khusus pelanggan hotel, restoran, cafe, catering dan usaha sejenis yang telah melakukan registrasi. Minimum pembelian 10 kg per kategori produk. Harga belum termasuk ongkos kirim dan dapat berubah mengikuti price list terbaru. Hubungi sales untuk konfirmasi harga dan ketersediaan.</div>
+
+</section>
+
+<section class="about" id="tentang">
+
+  <h2 class="section-title">Mitra Kebutuhan Dapur Profesional</h2>
+
+  <p class="sub">KARENA SELERA membantu bisnis kuliner menemukan pilihan bahan baku untuk kebutuhan operasional dapur.</p>
+
+  <div class="about-grid">
+
+    <div class="about-item"><strong>Beragam pilihan</strong>Seafood, ikan, daging, ayam dan frozen food.</div>
+
+    <div class="about-item"><strong>Layanan B2B</strong>Ditujukan untuk restoran, hotel, cafe dan catering.</div>
+
+    <div class="about-item"><strong>Penawaran langsung</strong>Konsultasikan kebutuhan dan jumlah pesanan melalui WhatsApp.</div>
+
+  </div>
+
+</section>
+
+<section class="contact" id="kontak">
+
+  <h2>Butuh Penawaran untuk Bisnis Anda?</h2>
+
+  <p>Hubungi sales KARENA SELERA untuk menanyakan produk, harga dan ketersediaan.</p>
+
+  <a class="btn" id="wa" href="#" target="_blank">HUBUNGI VIA WHATSAPP</a>
+
+  <p>WhatsApp: 081188810892</p>
+
+</section>
+
+<footer>© 2026 KARENA SELERA · Food Supply Partner<br>Produk dipasok melalui supplier rekanan.</footer>
+
+<script>
+
+const phone="6281188810892";
+
+const data=[
+
+["Frozen Food","Mix Vegetable","Rp37.000","per kg"],
+
+["Frozen Food","Wedges Potato","Rp46.000","per kg"],
+
+["Frozen Food","French Fries Shoestring","Rp40.000","per kg"],
+
+["Frozen Food","French Fries Crinkle Cut","Rp42.000","per kg"],
+
+["Frozen Food","French Fries Straight Cut","Rp41.000","per kg"],
+
+["Frozen Food","Chuka Idako 250 gr","Rp46.000","per pack"],
+
+["Frozen Food","Chuka Wakame 250 gr","Rp29.000","per pack"],
+
+["Ayam & Unggas","Ayam Broiler","Rp50.000","per ekor · ±1 kg"],
+
+["Ayam & Unggas","Drumstick","Rp62.000","per kg"],
+
+["Ayam & Unggas","Wings Stick","Rp66.000","per kg"],
+
+["Ayam & Unggas","Sayap Ayam","Rp55.000","per kg"],
+
+["Ayam & Unggas","Boneless Dada","Rp72.000","per kg"],
+
+["Ayam & Unggas","Paha Atas Ayam","Rp60.000","per kg"],
+
+["Ayam & Unggas","Boneless Paha Kulit","Rp73.000","per kg"],
+
+["Beef & Meat","Australian Beef Ribeye 200 gr","Rp68.000","per pack"],
+
+["Beef & Meat","Australian Beef Sirloin 200 gr","Rp55.000","per pack"],
+
+["Beef & Meat","Australian Beef Tenderloin 200 gr","Rp125.000","per pack"],
+
+["Beef & Meat","US Beef Ribeye 200 gr","Rp116.000","per pack"],
+
+["Beef & Meat","US Beef Sirloin 200 gr","Rp105.000","per pack"],
+
+["Beef & Meat","US Beef Tenderloin 200 gr","Rp167.000","per pack"],
+
+["Beef & Meat","Teriyaki Slice","Rp42.000","per pack"],
+
+["Beef & Meat","US Shortplate Slice","Rp55.000","per pack"],
+
+["Beef & Meat","Daging Semur","Rp158.000","per kg"],
+
+["Beef & Meat","Daging Rendang","Rp179.000","per kg"],
+
+["Beef & Meat","Saikoro 250 gr","Rp42.000","per pack"],
+
+["Salmon","Smoked Salmon","Rp460.000","per pack"],
+
+["Salmon","Salmon Loin Trout","Rp334.000","per kg"],
+
+["Salmon","Salmon Loin Coho","Rp295.000","per kg"],
+
+["Salmon","Salmon Loin Fresh","Rp480.000","per kg"],
+
+["Salmon","Salmon Loin Atlantik","Rp290.000","per kg"],
+
+["Salmon","Sashimi Cut","Rp115.000","per pack"],
+
+["Salmon","Salmon Sashimi 200 gr","Rp100.000","per pack"],
+
+["Salmon","Salmon Sashimi 250 gr","Rp120.000","per pack"],
+
+["Salmon","Salmon Portion Trout 200 gr","Rp68.000","per pack"],
+
+["Salmon","Salmon Portion Coho 200 gr","Rp60.000","per pack"],
+
+["Salmon","Salmon Belly 500 gr","Rp45.000","per pack"],
+
+["Salmon","Salmon Scrape 500 gr","Rp55.000","per pack"],
+
+["Ikan","Ikan Layur","Rp65.000","per kg"],
+
+["Ikan","Ikan Patin","Rp39.000","per kg"],
+
+["Ikan","Ikan Gabus","Rp80.000","per kg"],
+
+["Ikan","Ikan Gurame","Rp72.000","per kg"],
+
+["Ikan","Ikan Cakalang","Rp49.000","per kg"],
+
+["Ikan","Ikan Baronang","Rp76.000","per kg"],
+
+["Ikan","Ikan Nila Merah","Rp54.000","per kg"],
+
+["Ikan","Ikan Kakap Putih","Rp79.000","per kg"],
+
+["Ikan","Ikan Tenggiri Utuh","Rp119.000","per kg"],
+
+["Ikan","Tuna Belly","Rp86.000","per kg"],
+
+["Ikan","Ikan Tuna Saku","Rp120.000","per kg"],
+
+["Ikan","Ikan Tuna Steak","Rp130.000","per kg"],
+
+["Ikan","Ikan Dori Fillet BL","Rp47.000","per kg"],
+
+["Ikan","Ikan Kakap Merah Fillet","Rp100.000","per kg"],
+
+["Ikan","Unagi Kabayaki 200 gr","Rp135.000","per pack"],
+
+["Udang & Seafood","Udang Peci 50–60","Rp111.000","per kg"],
+
+["Udang & Seafood","Udang Kupas 41–50","Rp125.000","per kg"],
+
+["Udang & Seafood","Udang Vaname 40–50","Rp125.000","per kg"],
+
+["Udang & Seafood","Udang Vaname 30–40","Rp137.000","per kg"],
+
+["Udang & Seafood","Udang Pancet/Tiger 40–50","Rp130.000","per kg"],
+
+["Udang & Seafood","Udang Pancet/Tiger 21–25","Rp220.000","per kg"],
+
+["Udang & Seafood","Lobster Air Tawar 30–50","Rp110.000","per pack"],
+
+["Udang & Seafood","Cumi Tube","Rp89.000","per kg"],
+
+["Udang & Seafood","Cumi Sero","Rp114.000","per kg"],
+
+["Udang & Seafood","Cumi Bangka Besar","Rp167.000","per kg"],
+
+["Udang & Seafood","US Scallop 250 gr","Rp145.000","per pack"]
+
+];
+
+const cats=["Semua",...new Set(data.map(x=>x[0]))];
+
+let selected="Semua";
+
+const catBox=document.getElementById("categories");
+
+cats.forEach(c=>{let b=document.createElement("button");b.className="cat"+(c==="Semua"?" active":"");b.textContent=c;b.onclick=()=>{selected=c;document.querySelectorAll(".cat").forEach(x=>x.classList.toggle("active",x.textContent===c));render()};catBox.appendChild(b)});
+
+function render(){
+
+ const q=document.getElementById("search").value.toLowerCase();
+
+ const items=data.filter(x=>(selected==="Semua"||x[0]===selected)&&x[1].toLowerCase().includes(q));
+
+ document.getElementById("products").innerHTML=items.map(x=>`<article class="card"><span class="tag">${x[0]}</span><h3>${x[1]}</h3><p>Harga HOREKA · ${x[3]}</p><div class="price">${x[2]} <small>${x[3]}</small></div></article>`).join("")||"<p>Produk tidak ditemukan.</p>";
+
+}
+
+render();
+
+const msg=encodeURIComponent("Halo KARENA SELERA, saya mewakili bisnis kuliner dan ingin menanyakan katalog serta penawaran harga HOREKA.");
+
+document.getElementById("wa").href="https://wa.me/"+phone+"?text="+msg;
+
+</script>
+
+</body>
+
+</html>
