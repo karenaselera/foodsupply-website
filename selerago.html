@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KARENA SELERA — mitra pasokan bahan pangan untuk HOREKA.">
+<title>KARENA SELERA | Katalog HOREKA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --purple:#173f43;--purple2:#246b68;--purple3:#d69a55;--pink:#f4d6ad;
+ --cream:#fffaf2;--ink:#203b3b;--gold:#e9bd78;--wa:#25d366;--line:#e9ddcc;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#d99a58 0%,#c98249 27%,#28736e 67%,#123e45 100%);background-attachment:fixed;color:var(--cream);font-family:"DM Sans","Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.55}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.2;background:radial-gradient(ellipse at 18% 14%,#ffe1b4 0,transparent 36%),radial-gradient(ellipse at 82% 76%,#7bc4ad 0,transparent 34%),repeating-linear-gradient(165deg,transparent 0 120px,#fff4df22 121px,transparent 123px 240px)}
+header{position:sticky;top:0;z-index:10;background:#173f43eF;backdrop-filter:blur(12px);padding:12px max(16px,calc((100% - 1100px)/2));display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff2b}
+.brand{font-size:clamp(17px,3vw,22px);font-weight:900;letter-spacing:2px;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--gold)}
+.wa-icon,.wa-float{display:grid;place-items:center;background:var(--wa);box-shadow:0 4px 14px #0005}
+.wa-icon{width:44px;height:44px;border-radius:50%}
+.wa-icon svg{width:27px;height:27px}
+.hero{max-width:1100px;margin:auto;text-align:center;padding:55px 18px 28px}
+.kicker{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:2.5px}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(36px,7vw,62px);line-height:1.08;margin:13px 0;color:var(--cream);font-weight:700}
+.hero p{color:#fff4e6;max-width:680px;margin:15px auto 23px;font-size:17px}
+.cta{display:inline-block;background:var(--gold);color:#32104f;padding:13px 24px;border-radius:30px;font-weight:900;text-decoration:none;box-shadow:0 5px 18px #0003}
+.nav{max-width:1100px;margin:auto;padding:8px 16px 22px;display:flex;gap:9px;overflow-x:auto}
+.nav a{white-space:nowrap;border:1px solid #ffffff55;border-radius:24px;padding:8px 13px;color:var(--cream);text-decoration:none;font-size:13px}
+main{max-width:1100px;margin:auto;padding:0 16px 45px}
+.catalog-section{padding:24px 0 35px;scroll-margin-top:88px}
+.catalog-section h2{text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:clamp(28px,4vw,39px);margin:0 0 17px;color:var(--cream);font-weight:700}
+.catalog-image{display:block;max-width:940px;margin:auto;border-radius:15px;overflow:hidden;background:#fff;box-shadow:0 15px 40px #10002066}
+.catalog-image img{display:block;width:100%;height:auto}
+.price-wrap{max-width:940px;margin:12px auto 0;background:var(--cream);color:var(--ink);border-radius:14px;padding:15px;box-shadow:0 10px 28px #10002055}
+.price-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}
+.price-heading h3{margin:0;color:#a85e35;font-size:19px}
+.price-heading span{font-size:11px;color:#705c7b;font-weight:700}
+.price-table{width:100%;border-collapse:collapse;font-size:14px}
+.price-table th{background:#245b59;color:white;text-align:left;padding:9px 10px}
+.price-table td{padding:8px 10px;border-bottom:1px solid var(--line)}
+.price-table tr:last-child td{border-bottom:0}
+.price-table td:last-child{text-align:right;font-weight:900;white-space:nowrap;color:#9b5737}
+.price-note{font-size:12px;color:#6f5c78;margin:9px 2px 0}
+.terms{max-width:940px;margin:5px auto 55px;padding:0 16px;scroll-margin-top:95px}
+.terms-title{text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:clamp(27px,4vw,38px);margin:0 0 22px;color:var(--cream)}
+.terms-card{background:var(--cream);color:var(--ink);border-radius:16px;padding:20px 22px;margin:14px 0;box-shadow:0 12px 28px #10002055}
+.terms-card h3{color:#a85e35;font-size:21px;margin:0 0 10px}
+.terms-card ul{margin:0;padding-left:21px}
+.terms-card li{padding:4px 0;color:#3c2b49}
+footer{background:#12343a;text-align:center;padding:28px 18px 38px;color:#f2e6d6}
+footer strong{letter-spacing:2px;color:var(--cream)}
+footer p{margin:8px auto 0;max-width:650px}
+.wa-float{position:fixed;right:18px;bottom:22px;z-index:20;width:58px;height:58px;border-radius:50%}
+.wa-float svg{width:34px;height:34px}
+@media(max-width:600px){
+ header{padding:10px 14px}.hero{padding:42px 16px 25px}.hero p{font-size:15px}
+ main{padding:0 10px 35px}.catalog-section{padding:18px 0 27px}.catalog-image{border-radius:9px}
+ .price-wrap{padding:11px;border-radius:11px}.price-heading h3{font-size:17px}
+ .price-table{font-size:12px}.price-table th,.price-table td{padding:7px 6px}
+ .terms{padding:0 10px;margin-bottom:40px}.terms-card{padding:16px;border-radius:12px}
+ .terms-card h3{font-size:19px}.terms-card li{font-size:14px}
+}
+</style>
+</head>
+<body>
+<header>
+ <a class="brand" href="#">KARENA <span>SELERA</span></a>
+ <a class="wa-icon" href="https://wa.me/6281188810892" aria-label="WhatsApp KARENA SELERA" target="_blank" rel="noopener">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.2A12.4 12.4 0 0 0 5.3 22l-1.5 5.5 5.7-1.5A12.4 12.4 0 1 0 16 3.2Zm0 22.5a10 10 0 0 1-5.1-1.4l-.4-.2-3.4.9.9-3.3-.3-.5A10.1 10.1 0 1 1 16 25.7Zm5.5-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.7 5.8 5c.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg></a>
+</header>
+<section class="hero">
+ <div class="kicker">MITRA PASOKAN HOREKA</div>
+ <h1>Solusi Pasokan<br>Untuk Bisnis Kuliner.</h1>
+ <p>Katalog produk untuk hotel, restoran, kafe, dan katering.</p>
+ <a class="cta" href="https://wa.me/6281188810892?text=Halo%20KARENA%20SELERA%2C%20saya%20ingin%20bertanya%20tentang%20produk%20HOREKA." target="_blank" rel="noopener">Tanya Harga HOREKA</a>
+</section>
+<nav class="nav">
+ <a href="#katalog-1">Ikan Segar</a><a href="#katalog-2">Ikan Segar Lanjutan</a><a href="#katalog-3">Fillet & Steak</a><a href="#katalog-4">Udang</a><a href="#katalog-5">Cumi & Kerang</a><a href="#katalog-6">Salmon</a><a href="#katalog-7">Salmon Lainnya</a><a href="#katalog-8">Menu Jepang</a><a href="#katalog-9">Ayam</a><a href="#katalog-10">Daging & Kentang</a><a href="#syarat-ketentuan">Syarat & Ketentuan</a>
+</nav>
+<main>
+<section class="catalog-section" id="katalog-1"><h2>Ikan Segar</h2><a class="catalog-image" href="ikan-laut-1.jpg" target="_blank"><img src="ikan-laut-1.jpg" alt="Katalog Ikan Segar" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Ikan Layur</td><td>kg</td><td>Rp65.000</td></tr><tr><td>Ikan Patin</td><td>kg</td><td>Rp39.000</td></tr><tr><td>Ikan Selar</td><td>kg</td><td>Rp43.000</td></tr><tr><td>Ikan Gabus</td><td>kg</td><td>Rp80.000</td></tr><tr><td>Ikan Gurame</td><td>kg</td><td>Rp72.000</td></tr><tr><td>Ikan Cakalang</td><td>kg</td><td>Rp49.000</td></tr><tr><td>Ikan Baronang</td><td>kg</td><td>Rp76.000</td></tr><tr><td>Ikan Nila Merah</td><td>kg</td><td>Rp54.000</td></tr><tr><td>Ikan Ekor Kuning</td><td>kg</td><td>Rp75.000</td></tr><tr><td>Ikan Kakap Putih</td><td>kg</td><td>Rp79.000</td></tr><tr><td>Ikan Tongkol Abu</td><td>kg</td><td>Rp49.000</td></tr><tr><td>Ikan Kakap Merah</td><td>kg</td><td>Rp110.000</td></tr><tr><td>Ikan Tenggiri Utuh</td><td>kg</td><td>Rp119.000</td></tr><tr><td>Ikan Kembung Banjar</td><td>kg</td><td>Rp60.000</td></tr><tr><td>Ikan Teri Nasi Basah</td><td>pack 250 gr</td><td>Rp29.500</td></tr><tr><td>Ikan Kerapu Totol/Lumpur</td><td>kg</td><td>Rp85.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-2"><h2>Ikan Segar — Lanjutan</h2><a class="catalog-image" href="ikan-laut-2.jpg" target="_blank"><img src="ikan-laut-2.jpg" alt="Katalog Ikan Segar Lanjutan" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Produk pada price list</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Ikan Layur</td><td>kg</td><td>Rp65.000</td></tr><tr><td>Ikan Patin</td><td>kg</td><td>Rp39.000</td></tr><tr><td>Ikan Kembung Banjar</td><td>kg</td><td>Rp60.000</td></tr><tr><td>Ikan Tongkol Abu</td><td>kg</td><td>Rp49.000</td></tr><tr><td>Ikan Tenggiri Utuh</td><td>kg</td><td>Rp119.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-3"><h2>Fillet & Steak</h2><a class="catalog-image" href="ikan-fillet.jpg" target="_blank"><img src="ikan-fillet.jpg" alt="Katalog Fillet dan Steak" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan / kemasan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Tuna Belly</td><td>500 gr UP</td><td>Rp86.000</td></tr><tr><td>Rahang Tuna</td><td>500 gr UP</td><td>Rp83.000</td></tr><tr><td>Ikan Tuna Saku</td><td>300–500 gr</td><td>Rp120.000</td></tr><tr><td>Ikan Tuna Steak</td><td>500 gr isi 3–5</td><td>Rp105.000</td></tr><tr><td>Ikan Tenggiri Steak</td><td>500 gr isi 3–5</td><td>Rp90.000</td></tr><tr><td>Ikan Dori Fillet BL</td><td>isi 3–5</td><td>Rp47.000</td></tr><tr><td>Ikan Dori Fillet NBL</td><td>isi 3–5</td><td>Rp62.000</td></tr><tr><td>Kepala Kakap Merah</td><td>400–500 gr</td><td>Rp32.000</td></tr><tr><td>Ikan Kakap Merah Fillet</td><td>300–500 gr</td><td>Rp100.000</td></tr><tr><td>Ikan Kakap Putih Fillet</td><td>300–500 gr</td><td>Rp105.000</td></tr><tr><td>Unagi Kabayaki 200 gr</td><td>pack</td><td>Rp130.000</td></tr><tr><td>Ikan Bandeng Tanpa Duri</td><td>250–350 gr</td><td>Rp30.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-4"><h2>Udang</h2><a class="catalog-image" href="udang.jpg" target="_blank"><img src="udang.jpg" alt="Katalog Udang" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per kg kecuali tertulis lain</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan / size</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Udang Peci (50–60)</td><td>kg</td><td>Rp111.000</td></tr><tr><td>Udang Kupas 41–50</td><td>kg</td><td>Rp125.000</td></tr><tr><td>Udang Kupas 70–90</td><td>kg</td><td>Rp117.000</td></tr><tr><td>Udang Kupas 91–120</td><td>kg</td><td>Rp110.000</td></tr><tr><td>Udang Vaname (70)</td><td>kg</td><td>Rp105.000</td></tr><tr><td>Udang Vaname 50–60</td><td>kg</td><td>Rp117.000</td></tr><tr><td>Udang Vaname 40–50</td><td>kg</td><td>Rp125.000</td></tr><tr><td>Udang Vaname 30–40</td><td>kg</td><td>Rp137.000</td></tr><tr><td>Udang Pancet/Tiger 40–50</td><td>kg</td><td>Rp130.000</td></tr><tr><td>Udang Pancet/Tiger 30–35</td><td>kg</td><td>Rp190.000</td></tr><tr><td>Udang Pancet/Tiger 26–30</td><td>kg</td><td>Rp205.000</td></tr><tr><td>Udang Pancet/Tiger 21–25</td><td>kg</td><td>Rp220.000</td></tr><tr><td>Udang Pancet/Tiger 15–20</td><td>kg</td><td>Rp210.000</td></tr><tr><td>Udang Pancet/Tiger 10–12</td><td>kg</td><td>Rp270.000</td></tr><tr><td>Lobster Air Tawar (30/500 gr)</td><td>pack</td><td>Rp110.000</td></tr><tr><td>Lobster Air Tawar (40–50/500 gr)</td><td>pack</td><td>Rp136.000</td></tr><tr><td>Lobster Air Tawar (50–100/500 gr)</td><td>pack</td><td>Rp170.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-5"><h2>Cumi, Kerang & Kepiting</h2><a class="catalog-image" href="cumi-kerang.jpg" target="_blank"><img src="cumi-kerang.jpg" alt="Katalog Cumi, Kerang dan Kepiting" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan / size</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Cumi Asin</td><td>kg</td><td>Rp139.000</td></tr><tr><td>Udang Rebon</td><td>pack</td><td>Rp18.000</td></tr><tr><td>Teri Nasi Asin</td><td>pack</td><td>Rp18.000</td></tr><tr><td>Ikan Asin Pari</td><td>pack</td><td>Rp19.000</td></tr><tr><td>Ikan Asin Petek</td><td>pack</td><td>Rp13.000</td></tr><tr><td>Ikan Asin Gabus</td><td>pack</td><td>Rp23.000</td></tr><tr><td>Ikan Asin Layang</td><td>pack</td><td>Rp14.000</td></tr><tr><td>Udang Asin Besar</td><td>pack</td><td>Rp15.000</td></tr><tr><td>Ikan Asin Jambal</td><td>pack</td><td>Rp16.000</td></tr><tr><td>Cumi Tube</td><td>kg</td><td>Rp89.000</td></tr><tr><td>Cumi Sero</td><td>kg</td><td>Rp114.000</td></tr><tr><td>Cumi Bangka Besar</td><td>kg</td><td>Rp167.000</td></tr><tr><td>US Scallop 250 gr</td><td>pack</td><td>Rp145.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-6"><h2>Salmon</h2><a class="catalog-image" href="salmon-grade.jpg" target="_blank"><img src="salmon-grade.jpg" alt="Katalog Salmon" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Smoked Salmon</td><td>pack</td><td>Rp460.000</td></tr><tr><td>Salmon Loin Trout</td><td>kg</td><td>Rp334.000</td></tr><tr><td>Salmon Loin Coho</td><td>kg</td><td>Rp295.000</td></tr><tr><td>Salmon Loin Fresh</td><td>kg</td><td>Rp480.000</td></tr><tr><td>Salmon Loin Atlantik</td><td>kg</td><td>Rp290.000</td></tr><tr><td>Sashimi Cut</td><td>pack</td><td>Rp115.000</td></tr><tr><td>Salmon Sashimi 200 gr</td><td>pack</td><td>Rp100.000</td></tr><tr><td>Salmon Sashimi 250 gr</td><td>pack</td><td>Rp120.000</td></tr><tr><td>Salmon Fillet Atlantik 200 gr</td><td>pack</td><td>Rp65.000</td></tr><tr><td>Salmon Fillet Atlantik 250 gr</td><td>pack</td><td>Rp82.000</td></tr><tr><td>Salmon Portion Trout 200 gr</td><td>pack</td><td>Rp68.000</td></tr><tr><td>Salmon Portion Trout 250 gr</td><td>pack</td><td>Rp83.000</td></tr><tr><td>Salmon Portion Coho 200 gr</td><td>pack</td><td>Rp60.000</td></tr><tr><td>Salmon Portion Coho 250 gr</td><td>pack</td><td>Rp82.000</td></tr><tr><td>Salmon Belly 500 gr</td><td>pack</td><td>Rp45.000</td></tr><tr><td>Salmon Scrape 500 gr</td><td>pack</td><td>Rp55.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-7"><h2>Salmon Lainnya</h2><a class="catalog-image" href="salmon-lainnya.jpg" target="_blank"><img src="salmon-lainnya.jpg" alt="Katalog Salmon Lainnya" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Salmon Loin Trout</td><td>kg</td><td>Rp334.000</td></tr><tr><td>Salmon Loin Coho</td><td>kg</td><td>Rp295.000</td></tr><tr><td>Salmon Loin Fresh</td><td>kg</td><td>Rp480.000</td></tr><tr><td>Salmon Loin Atlantik</td><td>kg</td><td>Rp290.000</td></tr><tr><td>Salmon Portion Trout 200 gr</td><td>pack</td><td>Rp68.000</td></tr><tr><td>Salmon Portion Coho 200 gr</td><td>pack</td><td>Rp60.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-8"><h2>Menu Jepang</h2><a class="catalog-image" href="seafood-olahan.jpg" target="_blank"><img src="seafood-olahan.jpg" alt="Katalog Menu Jepang" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per kemasan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Chuka Idako 250 gr</td><td>pack</td><td>Rp46.000</td></tr><tr><td>Chuka Wakame 250 gr</td><td>pack</td><td>Rp29.000</td></tr><tr><td>Tobiko Orange 100 gr</td><td>pack</td><td>Rp45.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-9"><h2>Ayam</h2><a class="catalog-image" href="ayam.jpg" target="_blank"><img src="ayam.jpg" alt="Katalog Ayam" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan / kemasan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Bebekku</td><td>ekor / 1,9 kg</td><td>Rp105.000</td></tr><tr><td>Bebek Meiduck</td><td>ekor / 2,4 kg</td><td>Rp143.000</td></tr><tr><td>Ayam Broiler</td><td>ekor / 1 kg</td><td>Rp50.000</td></tr><tr><td>Drumstick</td><td>kg</td><td>Rp62.000</td></tr><tr><td>Wings Stick</td><td>kg</td><td>Rp66.000</td></tr><tr><td>Sayap Ayam</td><td>kg</td><td>Rp55.000</td></tr><tr><td>Middle Wings</td><td>kg</td><td>Rp62.000</td></tr><tr><td>Boneless Dada</td><td>kg</td><td>Rp72.000</td></tr><tr><td>Paha Atas Ayam</td><td>kg</td><td>Rp60.000</td></tr><tr><td>Paha Ayam Utuh</td><td>kg</td><td>Rp60.000</td></tr><tr><td>Ceker tanpa tulang</td><td>kg</td><td>Rp62.000</td></tr><tr><td>Boneless Paha Kulit</td><td>kg</td><td>Rp73.000</td></tr><tr><td>Ayam Bumbu Bakar</td><td>500 gr / 5 potong</td><td>Rp35.000</td></tr><tr><td>Ayam Bumbu Kuning</td><td>500 gr / 5 potong</td><td>Rp34.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+
+<section class="catalog-section" id="katalog-10"><h2>Daging & Kentang</h2><a class="catalog-image" href="beef-frozen.jpg" target="_blank"><img src="beef-frozen.jpg" alt="Katalog Daging dan Kentang" loading="lazy"></a>
+<div class="price-wrap"><div class="price-heading"><h3>Daftar Harga HOREKA</h3><span>Harga per satuan</span></div><table class="price-table"><thead><tr><th>Nama Produk</th><th>Satuan / kemasan</th><th>HOREKA</th></tr></thead><tbody>
+<tr><td>Mix Vegetable</td><td>kg</td><td>Rp37.000</td></tr><tr><td>Wedges Potato</td><td>kg</td><td>Rp46.000</td></tr><tr><td>French Fries Shoestring</td><td>kg</td><td>Rp40.000</td></tr><tr><td>French Fries Crinkle Cut</td><td>kg</td><td>Rp42.000</td></tr><tr><td>French Fries Straight Cut</td><td>kg</td><td>Rp41.000</td></tr><tr><td>Aus Ribeye 200 gr</td><td>pack</td><td>Rp68.000</td></tr><tr><td>Aus Sirloin 200 gr</td><td>pack</td><td>Rp55.000</td></tr><tr><td>Aus Tenderloin 200 gr</td><td>pack</td><td>Rp125.000</td></tr><tr><td>US Ribeye 200 gr</td><td>pack</td><td>Rp116.000</td></tr><tr><td>US Sirloin 200 gr</td><td>pack</td><td>Rp105.000</td></tr><tr><td>US Tenderloin 200 gr</td><td>pack</td><td>Rp167.000</td></tr><tr><td>Teriyaki</td><td>pack</td><td>Rp42.000</td></tr><tr><td>US Shortplate</td><td>pack</td><td>Rp55.000</td></tr><tr><td>Aus Yoshinoya 250 gr</td><td>pack</td><td>Rp54.000</td></tr><tr><td>Slice Non Lemak / Fat 250 gr</td><td>pack</td><td>Rp42.000</td></tr><tr><td>Creekstone Short Plate Choice</td><td>kg</td><td>Rp195.000</td></tr><tr><td>Bone Marrow</td><td>kg</td><td>Rp110.000</td></tr><tr><td>Daging Semur</td><td>kg</td><td>Rp158.000</td></tr><tr><td>Saikoro 250 gr</td><td>pack</td><td>Rp42.000</td></tr><tr><td>Daging Rendang</td><td>kg</td><td>Rp179.000</td></tr><tr><td>Oxtail Center Cut</td><td>kg</td><td>Rp275.000</td></tr><tr><td>Minced Beef 250 gr</td><td>pack</td><td>Rp39.000</td></tr>
+</tbody></table><p class="price-note">Harga mengikuti price list terbaru dan dapat berubah.</p></div></section>
+</main>
+<section class="terms" id="syarat-ketentuan"><h2 class="terms-title">Syarat & Ketentuan</h2>
+<article class="terms-card"><h3>HOREKA</h3><ul>
+<li>Khusus pelanggan Hotel, Restaurant, Café, Catering, dan usaha sejenis yang telah melakukan registrasi.</li>
+<li>Minimum pembelian 10 kg per kategori produk.</li>
+<li>Harga HOREKA merupakan special price dan belum termasuk ongkos kirim.</li>
+<li>Pembelian di bawah minimum ketentuan menggunakan harga yang berlaku sesuai kebijakan perusahaan.</li>
+</ul></article>
+<article class="terms-card"><h3>KETENTUAN UMUM</h3><ul>
+<li>Harga dapat berubah sewaktu-waktu sesuai kondisi harga produk dan kebijakan perusahaan.</li>
+<li>Price List terbaru menjadi acuan harga yang berlaku.</li>
+<li>Penggunaan harga wajib disesuaikan dengan jenis pelanggan, kategori produk, dan jumlah pembelian.</li>
+</ul></article>
+</section>
+<footer><strong>KARENA SELERA</strong><p>Harga dan ketersediaan dikonfirmasi melalui WhatsApp.</p></footer>
+<a class="wa-float" href="https://wa.me/6281188810892" target="_blank" rel="noopener" aria-label="Chat WhatsApp KARENA SELERA"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.2A12.4 12.4 0 0 0 5.3 22l-1.5 5.5 5.7-1.5A12.4 12.4 0 1 0 16 3.2Zm0 22.5a10 10 0 0 1-5.1-1.4l-.4-.2-3.4.9.9-3.3-.3-.5A10.1 10.1 0 1 1 16 25.7Zm5.5-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.7 5.8 5c.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg></a>
+</body></html>
